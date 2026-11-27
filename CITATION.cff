@@ -1,0 +1,23 @@
+
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it using the following metadata."
+title: "MsFEM-Python"
+type: software
+authors:
+  - family-names: "Huo"
+    given-names: "Senlin"
+  - family-names: "Cao"
+    given-names: "Yaqi"
+  - family-names: "Zhao"
+    given-names: "Yong"
+abstract: "An open-source Python implementation of the multiscale finite element method for two- and three-dimensional linear elasticity."
+repository-code: "https://github.com/yongzhao-msfem/MsFEM-Python"
+url: "https://github.com/yongzhao-msfem/MsFEM-Python"
+license: MIT
+keywords:
+  - Multiscale finite element method
+  - Linear elasticity
+  - Python
+  - Numerical basis functions
+  - Heterogeneous materials
+  - Computational mechanics
