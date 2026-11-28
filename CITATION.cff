@@ -11,8 +11,8 @@ authors:
   - family-names: "Zhao"
     given-names: "Yong"
 abstract: "An open-source Python implementation of the multiscale finite element method for two- and three-dimensional linear elasticity."
-repository-code: "https://github.com/yongzhao-msfem/MsFEM-Python"
-url: "https://github.com/yongzhao-msfem/MsFEM-Python"
+repository-code: "https://github.com/yaqicao-msfem/MsFEM-Python"
+url: "https://github.com/yaqicao-msfem/MsFEM-Python"
 license: MIT
 version: "1.0.0"
 date-released: "2026-11-27"
