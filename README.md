@@ -1,10 +1,11 @@
 # MsFEM-Python
 
-Supplementary code for the manuscript:
+Open-source code accompanying the manuscript:
 
 **An open-source Python implementation of the multiscale finite element method for two- and three-dimensional linear elasticity**
 
 **Authors:** Senlin Huo, Yaqi Cao, and Yong Zhao
+Repository maintainer: Yaqi Cao (caoyaqi21@nudt.edu.cn)
 
 ## 1. Scope
 
@@ -21,6 +22,7 @@ MsFEM-Python/
 ├── README.md
 ├── requirements.txt
 ├── LICENSE
+├── CITATION.cff
 ├── Supplementary_Material_2D/
 │   ├── Basic_Example_2D.py
 │   ├── Main_2D.py
@@ -240,7 +242,7 @@ See the accompanying `LICENSE` file for the complete license terms.
 
 The source code is publicly available in the MsFEM-Python GitHub repository:
 
-https://github.com/yongzhao-msfem/MsFEM-Python
+https://github.com/yaqicao-msfem/MsFEM-Python
 
 The repository provides the Python source code, default input configurations, dependency information, and instructions for reproducing the two- and three-dimensional numerical examples described in the manuscript.
 
