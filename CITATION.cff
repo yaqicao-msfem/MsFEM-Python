@@ -14,8 +14,8 @@ abstract: "An open-source Python implementation of the multiscale finite element
 repository-code: "https://github.com/yaqicao-msfem/MsFEM-Python"
 url: "https://github.com/yaqicao-msfem/MsFEM-Python"
 license: MIT
-version: "1.0.0"
-date-released: "2026-11-27"
+version: "1.0.1"
+date-released: "2026-11-28"
 keywords:
   - Multiscale finite element method
   - Linear elasticity
